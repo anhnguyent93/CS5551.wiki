@@ -1,3 +1,4 @@
+# Lab Assignment 2
 ## Requirements
 Create a single page application:
 1.	Have a text field that takes city name
